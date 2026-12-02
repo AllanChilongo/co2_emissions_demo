@@ -106,7 +106,7 @@ fig_chart.show()
 ```
 
 ```{python}
-emissions_long_1990_2022.head()num
+emissions_long_1990_2022.head()
 ```
 # Mapping Section
 
